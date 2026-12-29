@@ -21,8 +21,8 @@ const MOEDA    = { pt: 'USD', es: 'USD', en: 'USD' };   // moeda de cada idioma:
 const COTACAO  = 5.66;                 // quanto vale 1 dólar em reais (atualizar antes de publicar)
 const CHECKOUT = {                     // link da Digistore24 de cada idioma (se es/en ficarem sem link, usam o de pt)
   pt: 'https://www.checkout-ds24.com/product/805043',
-  es: '{{CHECKOUT_URL_ES}}',
-  en: '{{CHECKOUT_URL_EN}}'
+  es: 'https://www.checkout-ds24.com/product/805043',
+  en: 'https://www.checkout-ds24.com/product/805043'
 };
 const PIXEL_ID = '{{PIXEL_ID}}';       // número do pixel da Meta
 
@@ -306,7 +306,16 @@ if (PIXEL_ID.indexOf('{{') !== 0) {
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .fita div,.btn::after{animation:none} .btn,.fixo,.term li{transition:none!important} .fita{overflow-x:auto}}
 </style>
+
+
+<script src="https://www.digistore24-scripts.com/service/digistore.js"></script>
+<script type="text/javascript">
+digistorePromocode( { "product_id": 805043, "adjust_all_urls": true, "adjust_domain": true } );
+</script>
+  
 </head>
+  
+  
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <!-- SELO DA GARANTIA (desenho próprio) -->
